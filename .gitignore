@@ -1,0 +1,4 @@
+node_modules
+dist
+.env
+google-app-script/private-keys-n-such.md
